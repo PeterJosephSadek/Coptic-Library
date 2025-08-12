@@ -1,0 +1,17 @@
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\bin\Debug\net8.0\CopticLibrary.DataAccess.deps.json
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\bin\Debug\net8.0\CopticLibrary.DataAccess.runtimeconfig.json
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\bin\Debug\net8.0\CopticLibrary.DataAccess.dll
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\bin\Debug\net8.0\CopticLibrary.DataAccess.pdb
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\bin\Debug\net8.0\CopticLibrary.Core.dll
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\bin\Debug\net8.0\CopticLibrary.Core.pdb
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\obj\Debug\net8.0\CopticLibrary.DataAccess.csproj.AssemblyReference.cache
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\obj\Debug\net8.0\CopticLibrary.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\obj\Debug\net8.0\CopticLibrary.DataAccess.AssemblyInfoInputs.cache
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\obj\Debug\net8.0\CopticLibrary.DataAccess.AssemblyInfo.cs
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\obj\Debug\net8.0\CopticLibrary.DataAccess.csproj.CoreCompileInputs.cache
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\obj\Debug\net8.0\CopticLi.6EA488E8.Up2Date
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\obj\Debug\net8.0\CopticLibrary.DataAccess.dll
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\obj\Debug\net8.0\refint\CopticLibrary.DataAccess.dll
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\obj\Debug\net8.0\CopticLibrary.DataAccess.pdb
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\obj\Debug\net8.0\CopticLibrary.DataAccess.genruntimeconfig.cache
+D:\Private\CopticLibrary\CopticLibrary.DataAccess\obj\Debug\net8.0\ref\CopticLibrary.DataAccess.dll

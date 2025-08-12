@@ -1,0 +1,11 @@
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\bin\Debug\net8.0\CopticLibrary.BusinessLogic.deps.json
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\bin\Debug\net8.0\CopticLibrary.BusinessLogic.dll
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\bin\Debug\net8.0\CopticLibrary.BusinessLogic.pdb
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\CopticLibrary.BusinessLogic.GeneratedMSBuildEditorConfig.editorconfig
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\CopticLibrary.BusinessLogic.AssemblyInfoInputs.cache
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\CopticLibrary.BusinessLogic.AssemblyInfo.cs
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\CopticLibrary.BusinessLogic.csproj.CoreCompileInputs.cache
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\CopticLibrary.BusinessLogic.dll
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\refint\CopticLibrary.BusinessLogic.dll
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\CopticLibrary.BusinessLogic.pdb
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\ref\CopticLibrary.BusinessLogic.dll
