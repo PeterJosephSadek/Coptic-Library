@@ -5,6 +5,7 @@ D:\Private\CopticLibrary\CopticLibrary.Core\obj\Debug\net8.0\CopticLibrary.Core.
 D:\Private\CopticLibrary\CopticLibrary.Core\obj\Debug\net8.0\CopticLibrary.Core.AssemblyInfoInputs.cache
 D:\Private\CopticLibrary\CopticLibrary.Core\obj\Debug\net8.0\CopticLibrary.Core.AssemblyInfo.cs
 D:\Private\CopticLibrary\CopticLibrary.Core\obj\Debug\net8.0\CopticLibrary.Core.csproj.CoreCompileInputs.cache
+D:\Private\CopticLibrary\CopticLibrary.Core\obj\Debug\net8.0\CopticLibrary.Core.sourcelink.json
 D:\Private\CopticLibrary\CopticLibrary.Core\obj\Debug\net8.0\CopticLibrary.Core.dll
 D:\Private\CopticLibrary\CopticLibrary.Core\obj\Debug\net8.0\refint\CopticLibrary.Core.dll
 D:\Private\CopticLibrary\CopticLibrary.Core\obj\Debug\net8.0\CopticLibrary.Core.pdb

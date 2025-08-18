@@ -4,6 +4,76 @@
     "D:\\Private\\CopticLibrary\\CopticLibraryControlPanel\\CopticLibraryControlPanel.csproj": {}
   },
   "projects": {
+    "D:\\Private\\CopticLibrary\\CopticLibrary.BusinessLogic\\CopticLibrary.BusinessLogic.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Private\\CopticLibrary\\CopticLibrary.BusinessLogic\\CopticLibrary.BusinessLogic.csproj",
+        "projectName": "CopticLibrary.BusinessLogic",
+        "projectPath": "D:\\Private\\CopticLibrary\\CopticLibrary.BusinessLogic\\CopticLibrary.BusinessLogic.csproj",
+        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
+        "outputPath": "D:\\Private\\CopticLibrary\\CopticLibrary.BusinessLogic\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Private\\CopticLibrary\\CopticLibrary.Core\\CopticLibrary.Core.csproj": {
+                "projectPath": "D:\\Private\\CopticLibrary\\CopticLibrary.Core\\CopticLibrary.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
     "D:\\Private\\CopticLibrary\\CopticLibrary.Core\\CopticLibrary.Core.csproj": {
       "version": "1.0.0",
       "restore": {
@@ -99,6 +169,9 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
+              "D:\\Private\\CopticLibrary\\CopticLibrary.BusinessLogic\\CopticLibrary.BusinessLogic.csproj": {
+                "projectPath": "D:\\Private\\CopticLibrary\\CopticLibrary.BusinessLogic\\CopticLibrary.BusinessLogic.csproj"
+              },
               "D:\\Private\\CopticLibrary\\CopticLibrary.Core\\CopticLibrary.Core.csproj": {
                 "projectPath": "D:\\Private\\CopticLibrary\\CopticLibrary.Core\\CopticLibrary.Core.csproj"
               }
@@ -220,6 +293,10 @@
             "Microsoft.EntityFrameworkCore.SqlServer": {
               "target": "Package",
               "version": "[8.0.19, )"
+            },
+            "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
+              "target": "Package",
+              "version": "[8.0.7, )"
             }
           },
           "imports": [

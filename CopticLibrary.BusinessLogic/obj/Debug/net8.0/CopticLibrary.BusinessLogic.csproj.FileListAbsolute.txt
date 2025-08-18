@@ -5,7 +5,12 @@ D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\CopticLibr
 D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\CopticLibrary.BusinessLogic.AssemblyInfoInputs.cache
 D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\CopticLibrary.BusinessLogic.AssemblyInfo.cs
 D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\CopticLibrary.BusinessLogic.csproj.CoreCompileInputs.cache
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\CopticLibrary.BusinessLogic.sourcelink.json
 D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\CopticLibrary.BusinessLogic.dll
 D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\refint\CopticLibrary.BusinessLogic.dll
 D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\CopticLibrary.BusinessLogic.pdb
 D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\ref\CopticLibrary.BusinessLogic.dll
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\bin\Debug\net8.0\CopticLibrary.Core.dll
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\bin\Debug\net8.0\CopticLibrary.Core.pdb
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\CopticLibrary.BusinessLogic.csproj.AssemblyReference.cache
+D:\Private\CopticLibrary\CopticLibrary.BusinessLogic\obj\Debug\net8.0\CopticLi.DB6294B6.Up2Date

@@ -1,4 +1,8 @@
+using CopticLibrary.BusinessLogic.Interfaces;
+using CopticLibrary.BusinessLogic.Services;
+using CopticLibrary.Core.Interfaces;
 using CopticLibrary.DataAccess.Contexts;
+using CopticLibrary.DataAccess.Repositories;
 using Microsoft.EntityFrameworkCore;
 
 namespace CopticLibraryControlPanel
@@ -17,8 +21,18 @@ namespace CopticLibraryControlPanel
             builder.Services.AddDbContext<ApplicationDbContext>(options =>
                 options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
-            // Add services (business logic) here
-            // builder.Services.AddScoped<IProductService, ProductService>();
+
+            // Register repositories
+            builder.Services.AddScoped<IAuthorRepository, AuthorRepository>();
+            builder.Services.AddScoped<IBookRepository, BookRepository>();
+            builder.Services.AddScoped<ISubscriptionRepository, SubscriptionRepository>();
+            builder.Services.AddScoped<ISubscriptionPlanRepository, SubscriptionPlanRepository>();
+
+            // Register business logic services
+            builder.Services.AddScoped<IAuthorService, AuthorService>();
+            //builder.Services.AddScoped<IBookService, BookService>();
+            //builder.Services.AddScoped<ISubscriptionService, SubscriptionService>();
+            //builder.Services.AddScoped<ISubscriptionPlanService, SubscriptionPlanService>();
 
 
             var app = builder.Build();

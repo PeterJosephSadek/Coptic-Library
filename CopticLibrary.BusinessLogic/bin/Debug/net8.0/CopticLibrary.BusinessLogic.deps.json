@@ -7,14 +7,30 @@
   "targets": {
     ".NETCoreApp,Version=v8.0": {
       "CopticLibrary.BusinessLogic/1.0.0": {
+        "dependencies": {
+          "CopticLibrary.Core": "1.0.0"
+        },
         "runtime": {
           "CopticLibrary.BusinessLogic.dll": {}
+        }
+      },
+      "CopticLibrary.Core/1.0.0": {
+        "runtime": {
+          "CopticLibrary.Core.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       }
     }
   },
   "libraries": {
     "CopticLibrary.BusinessLogic/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CopticLibrary.Core/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

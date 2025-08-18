@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace CopticLibrary.Core.Interfaces
 {
-    internal interface IBookRepository
+    public interface IBookRepository
     {
         // Get all books
         Task<IEnumerable<Book>> GetAllAsync();
@@ -18,10 +18,7 @@ namespace CopticLibrary.Core.Interfaces
         // Add new book
         Task AddAsync(Book book);
 
-        // Update book
-        void Update(Book book);
-
-        // Delete book
-        void Remove(Book book);
+        Task UpdateAsync(Book book);
+        Task SoftDeleteAsync(int id);
     }
 }

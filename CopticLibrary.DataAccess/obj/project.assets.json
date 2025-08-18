@@ -1495,6 +1495,19 @@
           }
         }
       },
+      "CopticLibrary.BusinessLogic/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "CopticLibrary.Core": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/CopticLibrary.BusinessLogic.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CopticLibrary.BusinessLogic.dll": {}
+        }
+      },
       "CopticLibrary.Core/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
@@ -4004,6 +4017,11 @@
         "useSharedDesignerContext.txt"
       ]
     },
+    "CopticLibrary.BusinessLogic/1.0.0": {
+      "type": "project",
+      "path": "../CopticLibrary.BusinessLogic/CopticLibrary.BusinessLogic.csproj",
+      "msbuildProject": "../CopticLibrary.BusinessLogic/CopticLibrary.BusinessLogic.csproj"
+    },
     "CopticLibrary.Core/1.0.0": {
       "type": "project",
       "path": "../CopticLibrary.Core/CopticLibrary.Core.csproj",
@@ -4012,6 +4030,7 @@
   },
   "projectFileDependencyGroups": {
     "net8.0": [
+      "CopticLibrary.BusinessLogic >= 1.0.0",
       "CopticLibrary.Core >= 1.0.0",
       "Microsoft.EntityFrameworkCore >= 8.0.19",
       "Microsoft.EntityFrameworkCore.SqlServer >= 8.0.19",
@@ -4052,6 +4071,9 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
+            "D:\\Private\\CopticLibrary\\CopticLibrary.BusinessLogic\\CopticLibrary.BusinessLogic.csproj": {
+              "projectPath": "D:\\Private\\CopticLibrary\\CopticLibrary.BusinessLogic\\CopticLibrary.BusinessLogic.csproj"
+            },
             "D:\\Private\\CopticLibrary\\CopticLibrary.Core\\CopticLibrary.Core.csproj": {
               "projectPath": "D:\\Private\\CopticLibrary\\CopticLibrary.Core\\CopticLibrary.Core.csproj"
             }
