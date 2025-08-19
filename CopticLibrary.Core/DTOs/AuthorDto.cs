@@ -9,12 +9,13 @@ namespace CopticLibrary.Core.DTOs
 {
     public class AuthorDto
     {
+        public int Id { get; set; }
         public string FirstName { get; set; } = null!;
         public string LastName { get; set; } = null!;
         public string? Biography { get; set; }
         public string? ProfileImageURL { get; set; }
 
-        public string AddedBy { get; set; } = null!;
+        public IEnumerable<Book> Books { get; set; } = Enumerable.Empty<Book>();
 
     }
 }

@@ -10,9 +10,22 @@ namespace CopticLibrary.BusinessLogic.Interfaces
 {
     public interface IAuthorService
     {
-        Task CreateAuthorAsync(AuthorDto AuthorDto);
-        Task<Author> UpdateAuthorAsync(int id, AuthorDto request);
-        Task<Author> GetAuthorAsync(int id);
-        Task<IEnumerable<Author>> GetAllAuthorsAsync();
+        //For Dashboard
+        Task CreateAuthorAsync(CreateAuthorDto createAuthorDto);
+
+        //For Dashboard
+        Task UpdateAuthorAsync(int id, AuthorDto request);
+
+        //For API
+        Task<AuthorDetailsDto> GetDetailedAuthorAsync(int id);
+
+        //For API
+        Task<AuthorDto> GetAuthorAsync(int id);
+
+        //For API
+        Task<IEnumerable<AuthorDto>> GetAllAuthorsAsync();
+
+        //For Dashboard
+        Task<IEnumerable<AuthorDetailsDto>> GetAllAuthorsDetaildAsync();
     }
 }
